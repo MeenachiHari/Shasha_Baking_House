@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shasha Baking House</title>
+
+  <!-- Font Awesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
+    header {
+      background-color: #5A3525;
+      padding:50px 20px;
+      text-align: center;
+      color: white;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 80px;
+      font-style: italic;
+      text-shadow: 2px 2px 4px rgba(241, 236, 236, 0.562);
+      
+    }
+    .about-content {
+    width: 100%;
+    max-width: 100%;
+    margin: auto;
+    padding: 40px 60px;
+    background-color: rgba(255, 240, 225, 0.9);
+    box-sizing: border-box;
+    border-radius: 0;
+}
+
+    nav {
+    background-color: #ffa07a;
+    width: 100%;
+    padding: 15px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    margin: 0 25px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 20px;
+    }
+
+nav a:hover {
+    color: #5A3525;
+}
+    .section {
+                width: 100%;
+                padding: 40px 0;
+                text-align: center;
+                box-sizing: border-box;
+             }
+    .menu-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+    .menu-item {
+      background-color: #fff0e1;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      width: 220px;
+      padding: 15px;
+    }
+    .menu-item img {
+      width: 100%;
+      height: 140px;
+      border-radius: 8px;
+      object-fit: cover;
+    }
+    .menu-item h3 {
+      margin: 10px 0 5px;
+    }
+    footer {
+      background-color: #ffb347;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+    .contact {
+      background-color: #fff0e1;
+      padding: 20px;
+      border-radius: 10px;
+      display: inline-block;
+      margin-top: 20px;
+      text-align: left;
+      max-width: 400px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .contact p {
+      margin: 10px 0;
+      font-size: 16px;
+    }
+    .contact i {
+      margin-right: 8px;
+      color: #ff8c42;
+    }
+    .contact a {
+      text-decoration: none;
+      color: #651827;
+      font-weight: bold;
+    }
+    .contact a:hover {
+      text-decoration: underline;
+    }
+    .about-image {
+    width: 500px;
+    max-width: 100%;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+.about-content h3 {
+    color: #5A3525;
+    font-size: 25px;
+    
+}
+
+.about-content p {
+    font-family: 'Georgia', serif;
+    font-size: 18px;
+    color: #5A3525;
+    line-height: 1.8;
+    text-align: justify;
+    margin-bottom: 20px;
+    
+}
+
+.about-content .tagline {
+    text-align: center;
+    color: #a0522d;
+    font-style: italic;
+}
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Shasha Baking House</h1>
+    <p>Freshly Baked Happiness Everyday</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#menu">Menu</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+   <div id="about" class="section">
+    <div class="about-content"> 
+
+        <h3>Welcome to Shasha Baking House!</h3>
+
+        <p>
+        At Shasha Baking House, we believe every celebration deserves
+        something sweet and memorable. We are passionate about creating
+        freshly baked cakes, pastries, and desserts made with
+        high-quality ingredients, creativity, and love.
+        </p>
+
+        <p>
+        Whether you're celebrating a birthday, wedding, anniversary,
+        or a special moment with loved ones, our handcrafted treats
+        are designed to bring joy to every occasion.
+        </p>
+
+        <p>
+        From classic flavors to custom-designed cakes, we take pride
+        in delivering freshness, taste, and exceptional quality
+        in every bite.
+        </p>
+
+        <p>
+        Our mission is simple: to make life's sweetest moments
+        even sweeter with delicious baked creations that leave
+        lasting memories.
+        </p>
+
+        <h3 class="tagline">
+        Freshly Baked. Beautifully Crafted. Made with Love. ❤️
+        </h3>
+
+    </div>
+</div>
+
+  <div id="menu" class="section">
+    <h2>Our Menu</h2>
+    <div class="menu-grid">
+
+      <div class="menu-item">
+        <img src="IMAGES/images/BANANA BROWNIE.png" alt="Brownies">
+        <h3>Brownies</h3>
+        <p>Explore our delicious brownie varietes</p>
+
+      </div>
+
+      <div class="menu-item">
+        <img src="IMAGES/images/APPLE CHOCOLATE PUDDING.jpg" alt="Apple Pudding">
+        <h3>Apple Chocolate Pudding</h3>
+        <p>A Perfect Blend of Apples and Chocolate in Every Spoonful!</p>
+      </div>
+            <div class="menu-item">
+        <img src="IMAGES/images/HEALTH MIX BISCUIT.png" alt="Health Mix Biscuit">
+        <h3>Health Mix Biscuit</h3>
+        <p>Healthy Bites, Happy Moments!</p>
+      </div>
+
+      <div class="menu-item">
+        <img src="IMAGES/images/WHITE BISCUIT.jpeg" alt="Cashew Pie">
+        <h3>Cashew Pie</h3>
+        <p>Sweet and crunchy cashew-filled dessert delight.</p>
+      </div>
+
+      <div class="menu-item">
+        <img src="IMAGES/images/PLUM CAKE.jpg" alt="Cupcakes">
+        <h3>Red Velvet Cupcakes</h3>
+        <p>Soft, moist cupcakes topped with cream cheese frosting.</p>
+      </div>
+
+      <div class="menu-item">
+        <img src="IMAGES/images/URAD DAL LADDU.png" alt="Cookies">
+        <h3>Choco Chip Cookies</h3>
+        <p>Crunchy edges with gooey centers, filled with choco chips.</p>
+      </div>
+
+    </div>
+  </div>
+
+  <div id="contact" class="section">
+    <h2>Contact Us</h2>
+    <div class="contact">
+      <p><i class="fa-solid fa-location-dot"></i> 7th Cross, Krishna Nagar, Dharga, Hosur – 635109, Tamil Nadu</p>
+      <p>
+  <i class="fa-solid fa-phone-volume"></i>
+  <a href="https://wa.me/919003274330" target="_blank">
+    +91 90032 74330
+  </a>
+</p>
+
+<p>
+  <i class="fa-brands fa-whatsapp"></i>
+  <a href="https://wa.me/919003274330" target="_blank">
+    Chat with us on WhatsApp
+  </a>
+</p>
+    <p><i class="fa-solid fa-envelope"></i> <a href="mailto:nilamenachi@gmail.com?subject=Shasha%20Baking%20House%20Order">
+  nilamenachi@gmail.com</a>
+</p>
+      <p><i class="fa-brands fa-instagram"></i> <a href="https://www.instagram.com/shashabaking" target="_blank">@shashabaking</a></p>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 Shasha Baking House. All rights reserved.
+  </footer>
+
+</body>
+</html>
